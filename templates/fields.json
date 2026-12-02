@@ -1,0 +1,737 @@
+[
+  {
+    "key": "revenue_1",
+    "row": 8,
+    "group": "history",
+    "label": "Revenue stream 1",
+    "unit": "USD M"
+  },
+  {
+    "key": "revenue_2",
+    "row": 9,
+    "group": "history",
+    "label": "Revenue stream 2",
+    "unit": "USD M"
+  },
+  {
+    "key": "revenue_3",
+    "row": 10,
+    "group": "history",
+    "label": "Revenue stream 3",
+    "unit": "USD M"
+  },
+  {
+    "key": "revenue_4",
+    "row": 11,
+    "group": "history",
+    "label": "Revenue stream 4",
+    "unit": "USD M"
+  },
+  {
+    "key": "revenue",
+    "row": 12,
+    "group": "history",
+    "label": "Reported revenue",
+    "unit": "USD M"
+  },
+  {
+    "key": "cogs",
+    "row": 13,
+    "group": "history",
+    "label": "Cost of sales before acquired amortization",
+    "unit": "USD M"
+  },
+  {
+    "key": "research",
+    "row": 14,
+    "group": "history",
+    "label": "Research and development",
+    "unit": "USD M"
+  },
+  {
+    "key": "sga",
+    "row": 15,
+    "group": "history",
+    "label": "Selling and administrative expense",
+    "unit": "USD M"
+  },
+  {
+    "key": "amort",
+    "row": 16,
+    "group": "history",
+    "label": "Acquired amortization in EBIT",
+    "unit": "USD M"
+  },
+  {
+    "key": "special",
+    "row": 17,
+    "group": "history",
+    "label": "Other operating charges",
+    "unit": "USD M"
+  },
+  {
+    "key": "ebit",
+    "row": 18,
+    "group": "history",
+    "label": "Reported EBIT",
+    "unit": "USD M"
+  },
+  {
+    "key": "interest",
+    "row": 19,
+    "group": "history",
+    "label": "Interest expense, positive",
+    "unit": "USD M"
+  },
+  {
+    "key": "other_income",
+    "row": 20,
+    "group": "history",
+    "label": "Other income before tax",
+    "unit": "USD M"
+  },
+  {
+    "key": "tax",
+    "row": 21,
+    "group": "history",
+    "label": "Tax provision, expense positive",
+    "unit": "USD M"
+  },
+  {
+    "key": "below_tax",
+    "row": 22,
+    "group": "history",
+    "label": "Equity income and discontinued income",
+    "unit": "USD M"
+  },
+  {
+    "key": "net_income",
+    "row": 23,
+    "group": "history",
+    "label": "Reported net income",
+    "unit": "USD M"
+  },
+  {
+    "key": "basic",
+    "row": 24,
+    "group": "history",
+    "label": "Basic weighted-average shares",
+    "unit": "M shares"
+  },
+  {
+    "key": "diluted",
+    "row": 25,
+    "group": "history",
+    "label": "Diluted weighted-average shares",
+    "unit": "M shares"
+  },
+  {
+    "key": "cash",
+    "row": 28,
+    "group": "history",
+    "label": "Unrestricted cash",
+    "unit": "USD M"
+  },
+  {
+    "key": "st_invest",
+    "row": 29,
+    "group": "history",
+    "label": "Short-term investments",
+    "unit": "USD M"
+  },
+  {
+    "key": "ar",
+    "row": 30,
+    "group": "history",
+    "label": "Accounts receivable",
+    "unit": "USD M"
+  },
+  {
+    "key": "inventory",
+    "row": 31,
+    "group": "history",
+    "label": "Inventories",
+    "unit": "USD M"
+  },
+  {
+    "key": "other_ca",
+    "row": 32,
+    "group": "history",
+    "label": "Other current assets",
+    "unit": "USD M"
+  },
+  {
+    "key": "ppe",
+    "row": 33,
+    "group": "history",
+    "label": "Net property and equipment",
+    "unit": "USD M"
+  },
+  {
+    "key": "goodwill",
+    "row": 34,
+    "group": "history",
+    "label": "Goodwill",
+    "unit": "USD M"
+  },
+  {
+    "key": "intangibles",
+    "row": 35,
+    "group": "history",
+    "label": "Acquired intangibles",
+    "unit": "USD M"
+  },
+  {
+    "key": "other_assets",
+    "row": 36,
+    "group": "history",
+    "label": "Other noncurrent assets",
+    "unit": "USD M"
+  },
+  {
+    "key": "assets",
+    "row": 37,
+    "group": "history",
+    "label": "Reported assets",
+    "unit": "USD M"
+  },
+  {
+    "key": "ap",
+    "row": 38,
+    "group": "history",
+    "label": "Trade payables",
+    "unit": "USD M"
+  },
+  {
+    "key": "accruals",
+    "row": 39,
+    "group": "history",
+    "label": "Operating current liabilities ex payables",
+    "unit": "USD M"
+  },
+  {
+    "key": "debt",
+    "row": 40,
+    "group": "history",
+    "label": "Funded debt, current and long-term",
+    "unit": "USD M"
+  },
+  {
+    "key": "other_liab",
+    "row": 41,
+    "group": "history",
+    "label": "Other noncurrent liabilities",
+    "unit": "USD M"
+  },
+  {
+    "key": "common_cap",
+    "row": 42,
+    "group": "history",
+    "label": "Common stock and paid-in capital",
+    "unit": "USD M"
+  },
+  {
+    "key": "treasury",
+    "row": 43,
+    "group": "history",
+    "label": "Treasury stock",
+    "unit": "USD M"
+  },
+  {
+    "key": "retained",
+    "row": 44,
+    "group": "history",
+    "label": "Retained earnings",
+    "unit": "USD M"
+  },
+  {
+    "key": "oci",
+    "row": 45,
+    "group": "history",
+    "label": "Accumulated OCI and other equity",
+    "unit": "USD M"
+  },
+  {
+    "key": "equity",
+    "row": 46,
+    "group": "history",
+    "label": "Reported total equity",
+    "unit": "USD M"
+  },
+  {
+    "key": "rcash",
+    "row": 47,
+    "group": "history",
+    "label": "Restricted cash in other assets",
+    "unit": "USD M"
+  },
+  {
+    "key": "da",
+    "row": 50,
+    "group": "history",
+    "label": "D&A excluding acquired amortization",
+    "unit": "USD M"
+  },
+  {
+    "key": "cf_amort",
+    "row": 51,
+    "group": "history",
+    "label": "Acquired amortization in cash flows",
+    "unit": "USD M"
+  },
+  {
+    "key": "sbc",
+    "row": 52,
+    "group": "history",
+    "label": "Stock-based compensation",
+    "unit": "USD M"
+  },
+  {
+    "key": "wc_cf",
+    "row": 53,
+    "group": "history",
+    "label": "Operating working capital changes",
+    "unit": "USD M"
+  },
+  {
+    "key": "other_cfo",
+    "row": 54,
+    "group": "history",
+    "label": "Other adjustments and discontinued operating cash",
+    "unit": "USD M"
+  },
+  {
+    "key": "cfo",
+    "row": 55,
+    "group": "history",
+    "label": "Reported operating cash flow",
+    "unit": "USD M"
+  },
+  {
+    "key": "capex",
+    "row": 56,
+    "group": "history",
+    "label": "Cash capex, continuing operations",
+    "unit": "USD M"
+  },
+  {
+    "key": "other_cfi",
+    "row": 57,
+    "group": "history",
+    "label": "Investing cash flows excluding continuing capex",
+    "unit": "USD M"
+  },
+  {
+    "key": "cfi",
+    "row": 58,
+    "group": "history",
+    "label": "Reported investing cash flow",
+    "unit": "USD M"
+  },
+  {
+    "key": "debt_cf",
+    "row": 59,
+    "group": "history",
+    "label": "Net borrowing cash flow",
+    "unit": "USD M"
+  },
+  {
+    "key": "buybacks",
+    "row": 60,
+    "group": "history",
+    "label": "Treasury purchases, including tax withholding",
+    "unit": "USD M"
+  },
+  {
+    "key": "dividends",
+    "row": 61,
+    "group": "history",
+    "label": "Dividends paid",
+    "unit": "USD M"
+  },
+  {
+    "key": "other_cff",
+    "row": 62,
+    "group": "history",
+    "label": "Other financing cash flows",
+    "unit": "USD M"
+  },
+  {
+    "key": "cff",
+    "row": 63,
+    "group": "history",
+    "label": "Reported financing cash flow",
+    "unit": "USD M"
+  },
+  {
+    "key": "fx",
+    "row": 64,
+    "group": "history",
+    "label": "FX effect on cash",
+    "unit": "USD M"
+  },
+  {
+    "key": "startcash",
+    "row": 65,
+    "group": "history",
+    "label": "Beginning cash including restricted",
+    "unit": "USD M"
+  },
+  {
+    "key": "endcash",
+    "row": 66,
+    "group": "history",
+    "label": "Ending cash including restricted",
+    "unit": "USD M"
+  },
+  {
+    "key": "volume_1",
+    "row": 70,
+    "group": "forecast",
+    "label": "Volume or revenue growth 1",
+    "unit": "%"
+  },
+  {
+    "key": "price_1",
+    "row": 71,
+    "group": "forecast",
+    "label": "Price / mix growth 1",
+    "unit": "%"
+  },
+  {
+    "key": "volume_2",
+    "row": 72,
+    "group": "forecast",
+    "label": "Volume or revenue growth 2",
+    "unit": "%"
+  },
+  {
+    "key": "price_2",
+    "row": 73,
+    "group": "forecast",
+    "label": "Price / mix growth 2",
+    "unit": "%"
+  },
+  {
+    "key": "volume_3",
+    "row": 74,
+    "group": "forecast",
+    "label": "Volume or revenue growth 3",
+    "unit": "%"
+  },
+  {
+    "key": "price_3",
+    "row": 75,
+    "group": "forecast",
+    "label": "Price / mix growth 3",
+    "unit": "%"
+  },
+  {
+    "key": "volume_4",
+    "row": 76,
+    "group": "forecast",
+    "label": "Volume or revenue growth 4",
+    "unit": "%"
+  },
+  {
+    "key": "price_4",
+    "row": 77,
+    "group": "forecast",
+    "label": "Price / mix growth 4",
+    "unit": "%"
+  },
+  {
+    "key": "gross_margin",
+    "row": 78,
+    "group": "forecast",
+    "label": "Gross margin before acquired amortization",
+    "unit": "%"
+  },
+  {
+    "key": "rd_ratio",
+    "row": 79,
+    "group": "forecast",
+    "label": "R&D / revenue",
+    "unit": "%"
+  },
+  {
+    "key": "sga_ratio",
+    "row": 80,
+    "group": "forecast",
+    "label": "SG&A / revenue",
+    "unit": "%"
+  },
+  {
+    "key": "acq_amort",
+    "row": 81,
+    "group": "forecast",
+    "label": "Acquired amortization expense",
+    "unit": "USD M"
+  },
+  {
+    "key": "receivable_days",
+    "row": 82,
+    "group": "forecast",
+    "label": "Receivable days",
+    "unit": "days"
+  },
+  {
+    "key": "inventory_days",
+    "row": 83,
+    "group": "forecast",
+    "label": "Inventory days",
+    "unit": "days"
+  },
+  {
+    "key": "payable_days",
+    "row": 84,
+    "group": "forecast",
+    "label": "Payable days",
+    "unit": "days"
+  },
+  {
+    "key": "capex_rate",
+    "row": 85,
+    "group": "forecast",
+    "label": "Capital spending / revenue",
+    "unit": "%"
+  },
+  {
+    "key": "dep_rate",
+    "row": 86,
+    "group": "forecast",
+    "label": "Other D&A / beginning net PP&E",
+    "unit": "%"
+  },
+  {
+    "key": "repay",
+    "row": 87,
+    "group": "forecast",
+    "label": "Debt maturities paid",
+    "unit": "USD M"
+  },
+  {
+    "key": "debt_raise",
+    "row": 88,
+    "group": "forecast",
+    "label": "New borrowing",
+    "unit": "USD M"
+  },
+  {
+    "key": "payout",
+    "row": 89,
+    "group": "forecast",
+    "label": "Cash dividend / positive net income",
+    "unit": "%"
+  },
+  {
+    "key": "buyback_rate",
+    "row": 90,
+    "group": "forecast",
+    "label": "Treasury purchases / revenue",
+    "unit": "%"
+  },
+  {
+    "key": "sbc_rate",
+    "row": 91,
+    "group": "forecast",
+    "label": "Stock-based pay / revenue",
+    "unit": "%"
+  },
+  {
+    "key": "tax_rate",
+    "row": 92,
+    "group": "forecast",
+    "label": "Normalized income tax rate",
+    "unit": "%"
+  },
+  {
+    "key": "cash_yield",
+    "row": 93,
+    "group": "forecast",
+    "label": "Yield on beginning liquid balances",
+    "unit": "%"
+  },
+  {
+    "key": "coupon",
+    "row": 94,
+    "group": "forecast",
+    "label": "Effective interest / average funded debt",
+    "unit": "%"
+  },
+  {
+    "key": "close",
+    "row": 98,
+    "group": "market",
+    "label": "Closing price",
+    "unit": "$/share"
+  },
+  {
+    "key": "shares",
+    "row": 99,
+    "group": "market",
+    "label": "Basic spot shares",
+    "unit": "M shares"
+  },
+  {
+    "key": "incremental",
+    "row": 100,
+    "group": "market",
+    "label": "Incremental dilutive awards",
+    "unit": "M shares"
+  },
+  {
+    "key": "warrant_max",
+    "row": 101,
+    "group": "market",
+    "label": "Maximum contingent shares",
+    "unit": "M shares"
+  },
+  {
+    "key": "warrant_probability",
+    "row": 102,
+    "group": "market",
+    "label": "Assumed fraction vesting",
+    "unit": "%"
+  },
+  {
+    "key": "warrant_strike",
+    "row": 103,
+    "group": "market",
+    "label": "Contingent warrant exercise price",
+    "unit": "$/share"
+  },
+  {
+    "key": "rf",
+    "row": 104,
+    "group": "market",
+    "label": "10-year risk-free yield",
+    "unit": "%"
+  },
+  {
+    "key": "erp",
+    "row": 105,
+    "group": "market",
+    "label": "Implied equity risk premium",
+    "unit": "%"
+  },
+  {
+    "key": "beta",
+    "row": 106,
+    "group": "market",
+    "label": "Cash-adjusted unlevered peer beta",
+    "unit": "x"
+  },
+  {
+    "key": "spread",
+    "row": 107,
+    "group": "market",
+    "label": "Synthetic credit spread",
+    "unit": "%"
+  },
+  {
+    "key": "debt_fv",
+    "row": 108,
+    "group": "market",
+    "label": "Market value of debt",
+    "unit": "USD M"
+  },
+  {
+    "key": "cash_floor",
+    "row": 109,
+    "group": "market",
+    "label": "Operating cash / revenue",
+    "unit": "%"
+  },
+  {
+    "key": "nonop",
+    "row": 110,
+    "group": "market",
+    "label": "Nonoperating investments and receivables",
+    "unit": "USD M"
+  },
+  {
+    "key": "claims",
+    "row": 111,
+    "group": "market",
+    "label": "Preferred, minority and other senior claims",
+    "unit": "USD M"
+  },
+  {
+    "key": "g",
+    "row": 112,
+    "group": "market",
+    "label": "Terminal growth",
+    "unit": "%"
+  },
+  {
+    "key": "roic",
+    "row": 113,
+    "group": "market",
+    "label": "Return on incremental terminal capital",
+    "unit": "%"
+  },
+  {
+    "key": "volume_shock",
+    "row": 114,
+    "group": "market",
+    "label": "Stream 1 growth downside",
+    "unit": "points"
+  },
+  {
+    "key": "margin_shock",
+    "row": 115,
+    "group": "market",
+    "label": "Gross margin downside",
+    "unit": "points"
+  },
+  {
+    "key": "price_shock",
+    "row": 116,
+    "group": "market",
+    "label": "Stream 2 price growth downside",
+    "unit": "points"
+  },
+  {
+    "key": "capex_shock",
+    "row": 117,
+    "group": "market",
+    "label": "Capex intensity upside",
+    "unit": "points"
+  },
+  {
+    "key": "wacc_step",
+    "row": 118,
+    "group": "market",
+    "label": "WACC step",
+    "unit": "points"
+  },
+  {
+    "key": "growth_step",
+    "row": 119,
+    "group": "market",
+    "label": "Terminal growth step",
+    "unit": "points"
+  },
+  {
+    "key": "fcf_override",
+    "row": 120,
+    "group": "market",
+    "label": "Elapsed first-year FCFF adjustment",
+    "unit": "USD M"
+  },
+  {
+    "key": "netcash_adjust",
+    "row": 121,
+    "group": "market",
+    "label": "Correction to prorated net cash at valuation",
+    "unit": "USD M"
+  },
+  {
+    "key": "q1_guidance",
+    "row": 122,
+    "group": "market",
+    "label": "First-quarter revenue guidance midpoint",
+    "unit": "USD M"
+  }
+]

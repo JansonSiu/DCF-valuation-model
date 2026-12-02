@@ -1,0 +1,2563 @@
+{
+  "company": "Advanced Micro Devices, Inc.",
+  "ticker": "AMD",
+  "currency": "USD",
+  "as_of": "2026-02-05",
+  "period_ends": [
+    "2023-12-30",
+    "2024-12-28",
+    "2025-12-27",
+    "2026-12-26",
+    "2027-12-25",
+    "2028-12-30",
+    "2029-12-29",
+    "2030-12-28"
+  ],
+  "streams": [
+    "Data Center",
+    "Client",
+    "Gaming",
+    "Embedded"
+  ],
+  "inputs": {
+    "revenue_1": {
+      "value": [
+        6496,
+        12579,
+        16635
+      ],
+      "note": "Note 4, revenue by segment and product category. Data Center.",
+      "sources": [
+        "K"
+      ]
+    },
+    "revenue_2": {
+      "value": [
+        4651,
+        7054,
+        10640
+      ],
+      "note": "Note 4, revenue by segment and product category. Client.",
+      "sources": [
+        "K"
+      ]
+    },
+    "revenue_3": {
+      "value": [
+        6212,
+        2595,
+        3910
+      ],
+      "note": "Note 4, revenue by segment and product category. Gaming.",
+      "sources": [
+        "K"
+      ]
+    },
+    "revenue_4": {
+      "value": [
+        5321,
+        3557,
+        3454
+      ],
+      "note": "Note 4, revenue by segment and product category. Embedded.",
+      "sources": [
+        "K"
+      ]
+    },
+    "revenue": {
+      "value": [
+        22680,
+        25785,
+        34639
+      ],
+      "note": "Item 8, consolidated statements of operations.",
+      "sources": [
+        "K"
+      ]
+    },
+    "cogs": {
+      "value": [
+        11278,
+        12114,
+        16456
+      ],
+      "note": "Item 8, consolidated statements of operations.",
+      "sources": [
+        "K"
+      ]
+    },
+    "research": {
+      "value": [
+        5872,
+        6456,
+        8091
+      ],
+      "note": "Item 8, consolidated statements of operations.",
+      "sources": [
+        "K"
+      ]
+    },
+    "sga": {
+      "value": [
+        2318,
+        2735,
+        4144
+      ],
+      "note": "Item 8, consolidated statements of operations.",
+      "sources": [
+        "K"
+      ]
+    },
+    "amort": {
+      "value": [
+        2811,
+        2394,
+        2254
+      ],
+      "note": "Item 8, consolidated statements of operations.",
+      "sources": [
+        "K"
+      ]
+    },
+    "special": {
+      "value": [
+        0,
+        186,
+        0
+      ],
+      "note": "Item 8, consolidated statements of operations.",
+      "sources": [
+        "K"
+      ]
+    },
+    "ebit": {
+      "value": [
+        401,
+        1900,
+        3694
+      ],
+      "note": "Item 8, consolidated statements of operations.",
+      "sources": [
+        "K"
+      ]
+    },
+    "interest": {
+      "value": [
+        106,
+        92,
+        131
+      ],
+      "note": "Item 8, consolidated statements of operations.",
+      "sources": [
+        "K"
+      ]
+    },
+    "other_income": {
+      "value": [
+        197,
+        181,
+        577
+      ],
+      "note": "Item 8, consolidated statements of operations.",
+      "sources": [
+        "K"
+      ]
+    },
+    "tax": {
+      "value": [
+        -346,
+        381,
+        -103
+      ],
+      "note": "Item 8, consolidated statements of operations.",
+      "sources": [
+        "K"
+      ]
+    },
+    "below_tax": {
+      "value": [
+        16,
+        33,
+        92
+      ],
+      "note": "Item 8, consolidated statements of operations.",
+      "sources": [
+        "K"
+      ]
+    },
+    "net_income": {
+      "value": [
+        854,
+        1641,
+        4335
+      ],
+      "note": "Item 8, consolidated statements of operations.",
+      "sources": [
+        "K"
+      ]
+    },
+    "basic": {
+      "value": [
+        1614,
+        1620,
+        1624
+      ],
+      "note": "Item 8, consolidated statements of operations.",
+      "sources": [
+        "K"
+      ]
+    },
+    "diluted": {
+      "value": [
+        1625,
+        1637,
+        1636
+      ],
+      "note": "Item 8, consolidated statements of operations.",
+      "sources": [
+        "K"
+      ]
+    },
+    "cash": {
+      "value": [
+        3933,
+        3787,
+        5539
+      ],
+      "note": "Item 8, balance sheets and cash flow reconciliation. FY23 follows FY25 categories. Other assets include deferred tax assets, ROU assets and investments.",
+      "sources": [
+        "K",
+        "P"
+      ]
+    },
+    "st_invest": {
+      "value": [
+        1840,
+        1345,
+        5013
+      ],
+      "note": "Item 8, balance sheets and cash flow reconciliation. FY23 follows FY25 categories. Other assets include deferred tax assets, ROU assets and investments.",
+      "sources": [
+        "K",
+        "P"
+      ]
+    },
+    "ar": {
+      "value": [
+        4323,
+        6192,
+        6315
+      ],
+      "note": "Item 8, balance sheets and cash flow reconciliation. FY23 follows FY25 categories. Other assets include deferred tax assets, ROU assets and investments.",
+      "sources": [
+        "K",
+        "P"
+      ]
+    },
+    "inventory": {
+      "value": [
+        4351,
+        5734,
+        7920
+      ],
+      "note": "Item 8, balance sheets and cash flow reconciliation. FY23 follows FY25 categories. Other assets include deferred tax assets, ROU assets and investments.",
+      "sources": [
+        "K",
+        "P"
+      ]
+    },
+    "other_ca": {
+      "value": [
+        2321,
+        1991,
+        2160
+      ],
+      "note": "Item 8, balance sheets and cash flow reconciliation. FY23 follows FY25 categories. Other assets include deferred tax assets, ROU assets and investments.",
+      "sources": [
+        "K",
+        "P"
+      ]
+    },
+    "ppe": {
+      "value": [
+        1589,
+        1802,
+        2312
+      ],
+      "note": "Item 8, balance sheets and cash flow reconciliation. FY23 follows FY25 categories. Other assets include deferred tax assets, ROU assets and investments.",
+      "sources": [
+        "K",
+        "P"
+      ]
+    },
+    "goodwill": {
+      "value": [
+        24262,
+        24839,
+        25126
+      ],
+      "note": "Item 8, balance sheets and cash flow reconciliation. FY23 follows FY25 categories. Other assets include deferred tax assets, ROU assets and investments.",
+      "sources": [
+        "K",
+        "P"
+      ]
+    },
+    "intangibles": {
+      "value": [
+        21363,
+        18930,
+        16705
+      ],
+      "note": "Item 8, balance sheets and cash flow reconciliation. FY23 follows FY25 categories. Other assets include deferred tax assets, ROU assets and investments.",
+      "sources": [
+        "K",
+        "P"
+      ]
+    },
+    "other_assets": {
+      "value": [
+        3903,
+        4606,
+        5836
+      ],
+      "note": "Item 8, balance sheets and cash flow reconciliation. FY23 follows FY25 categories. Other assets include deferred tax assets, ROU assets and investments.",
+      "sources": [
+        "K",
+        "P"
+      ]
+    },
+    "assets": {
+      "value": [
+        67885,
+        69226,
+        76926
+      ],
+      "note": "Item 8, balance sheets and cash flow reconciliation. FY23 follows FY25 categories. Other assets include deferred tax assets, ROU assets and investments.",
+      "sources": [
+        "K",
+        "P"
+      ]
+    },
+    "ap": {
+      "value": [
+        2418,
+        2466,
+        2929
+      ],
+      "note": "Item 8, balance sheets and cash flow reconciliation. FY23 follows FY25 categories. Other assets include deferred tax assets, ROU assets and investments.",
+      "sources": [
+        "K",
+        "P"
+      ]
+    },
+    "accruals": {
+      "value": [
+        3520,
+        4815,
+        5652
+      ],
+      "note": "Item 8, balance sheets and cash flow reconciliation. FY23 follows FY25 categories. Other assets include deferred tax assets, ROU assets and investments.",
+      "sources": [
+        "K",
+        "P"
+      ]
+    },
+    "debt": {
+      "value": [
+        2468,
+        1721,
+        3222
+      ],
+      "note": "Item 8, balance sheets and cash flow reconciliation. FY23 follows FY25 categories. Other assets include deferred tax assets, ROU assets and investments.",
+      "sources": [
+        "K",
+        "P"
+      ]
+    },
+    "other_liab": {
+      "value": [
+        3587,
+        2656,
+        2124
+      ],
+      "note": "Item 8, balance sheets and cash flow reconciliation. FY23 follows FY25 categories. Other assets include deferred tax assets, ROU assets and investments.",
+      "sources": [
+        "K",
+        "P"
+      ]
+    },
+    "common_cap": {
+      "value": [
+        59693,
+        61379,
+        63382
+      ],
+      "note": "Item 8, balance sheets and cash flow reconciliation. FY23 follows FY25 categories. Other assets include deferred tax assets, ROU assets and investments.",
+      "sources": [
+        "K",
+        "P"
+      ]
+    },
+    "treasury": {
+      "value": [
+        -4514,
+        -6106,
+        -7079
+      ],
+      "note": "Item 8, balance sheets and cash flow reconciliation. FY23 follows FY25 categories. Other assets include deferred tax assets, ROU assets and investments.",
+      "sources": [
+        "K",
+        "P"
+      ]
+    },
+    "retained": {
+      "value": [
+        723,
+        2364,
+        6699
+      ],
+      "note": "Item 8, balance sheets and cash flow reconciliation. FY23 follows FY25 categories. Other assets include deferred tax assets, ROU assets and investments.",
+      "sources": [
+        "K",
+        "P"
+      ]
+    },
+    "oci": {
+      "value": [
+        -10,
+        -69,
+        -3
+      ],
+      "note": "Item 8, balance sheets and cash flow reconciliation. FY23 follows FY25 categories. Other assets include deferred tax assets, ROU assets and investments.",
+      "sources": [
+        "K",
+        "P"
+      ]
+    },
+    "equity": {
+      "value": [
+        55892,
+        57568,
+        62999
+      ],
+      "note": "Item 8, balance sheets and cash flow reconciliation. FY23 follows FY25 categories. Other assets include deferred tax assets, ROU assets and investments.",
+      "sources": [
+        "K",
+        "P"
+      ]
+    },
+    "rcash": {
+      "value": [
+        0,
+        24,
+        17
+      ],
+      "note": "Item 8, balance sheets and cash flow reconciliation. FY23 follows FY25 categories. Other assets include deferred tax assets, ROU assets and investments.",
+      "sources": [
+        "K",
+        "P"
+      ]
+    },
+    "da": {
+      "value": [
+        642,
+        671,
+        750
+      ],
+      "note": "Item 8, consolidated cash flows. Discontinued cash flows enter reported totals. The forecast includes continuing operations only.",
+      "sources": [
+        "K"
+      ]
+    },
+    "cf_amort": {
+      "value": [
+        2811,
+        2393,
+        2254
+      ],
+      "note": "Item 8, consolidated cash flows. Discontinued cash flows enter reported totals. The forecast includes continuing operations only.",
+      "sources": [
+        "K"
+      ]
+    },
+    "sbc": {
+      "value": [
+        1384,
+        1407,
+        1638
+      ],
+      "note": "Item 8, consolidated cash flows. Discontinued cash flows enter reported totals. The forecast includes continuing operations only.",
+      "sources": [
+        "K"
+      ]
+    },
+    "wc_cf": {
+      "value": [
+        -3049,
+        -2098,
+        -2378
+      ],
+      "note": "Item 8, consolidated cash flows. Discontinued cash flows enter reported totals. The forecast includes continuing operations only.",
+      "sources": [
+        "K"
+      ]
+    },
+    "other_cfo": {
+      "value": [
+        -975,
+        -973,
+        1110
+      ],
+      "note": "Item 8, consolidated cash flows. Discontinued cash flows enter reported totals. The forecast includes continuing operations only.",
+      "sources": [
+        "K"
+      ]
+    },
+    "cfo": {
+      "value": [
+        1667,
+        3041,
+        7709
+      ],
+      "note": "Item 8, consolidated cash flows. Discontinued cash flows enter reported totals. The forecast includes continuing operations only.",
+      "sources": [
+        "K"
+      ]
+    },
+    "capex": {
+      "value": [
+        546,
+        636,
+        974
+      ],
+      "note": "Item 8, consolidated cash flows. Discontinued cash flows enter reported totals. The forecast includes continuing operations only.",
+      "sources": [
+        "K"
+      ]
+    },
+    "other_cfi": {
+      "value": [
+        -877,
+        -465,
+        -4559
+      ],
+      "note": "Item 8, consolidated cash flows. Discontinued cash flows enter reported totals. The forecast includes continuing operations only.",
+      "sources": [
+        "K"
+      ]
+    },
+    "cfi": {
+      "value": [
+        -1423,
+        -1101,
+        -5533
+      ],
+      "note": "Item 8, consolidated cash flows. Discontinued cash flows enter reported totals. The forecast includes continuing operations only.",
+      "sources": [
+        "K"
+      ]
+    },
+    "debt_cf": {
+      "value": [
+        0,
+        -750,
+        1491
+      ],
+      "note": "Item 8, consolidated cash flows. Discontinued cash flows enter reported totals. The forecast includes continuing operations only.",
+      "sources": [
+        "K"
+      ]
+    },
+    "buybacks": {
+      "value": [
+        -1412,
+        -1590,
+        -1923
+      ],
+      "note": "Item 8, consolidated cash flows. Discontinued cash flows enter reported totals. The forecast includes continuing operations only.",
+      "sources": [
+        "K"
+      ]
+    },
+    "dividends": {
+      "value": [
+        0,
+        0,
+        0
+      ],
+      "note": "Item 8, consolidated cash flows. Discontinued cash flows enter reported totals. The forecast includes continuing operations only.",
+      "sources": [
+        "K"
+      ]
+    },
+    "other_cff": {
+      "value": [
+        266,
+        278,
+        1
+      ],
+      "note": "Item 8, consolidated cash flows. Discontinued cash flows enter reported totals. The forecast includes continuing operations only.",
+      "sources": [
+        "K"
+      ]
+    },
+    "cff": {
+      "value": [
+        -1146,
+        -2062,
+        -431
+      ],
+      "note": "Item 8, consolidated cash flows. Discontinued cash flows enter reported totals. The forecast includes continuing operations only.",
+      "sources": [
+        "K"
+      ]
+    },
+    "fx": {
+      "value": [
+        0,
+        0,
+        0
+      ],
+      "note": "Item 8, consolidated cash flows. Discontinued cash flows enter reported totals. The forecast includes continuing operations only.",
+      "sources": [
+        "K"
+      ]
+    },
+    "startcash": {
+      "value": [
+        4835,
+        3933,
+        3811
+      ],
+      "note": "Item 8, consolidated cash flows. Discontinued cash flows enter reported totals. The forecast includes continuing operations only.",
+      "sources": [
+        "K"
+      ]
+    },
+    "endcash": {
+      "value": [
+        3933,
+        3811,
+        5556
+      ],
+      "note": "Item 8, consolidated cash flows. Discontinued cash flows enter reported totals. The forecast includes continuing operations only.",
+      "sources": [
+        "K"
+      ]
+    },
+    "volume_1": {
+      "value": [
+        0.54,
+        0.5,
+        0.4,
+        0.3,
+        0.2
+      ],
+      "note": "Revenue growth proxy for accelerators and server CPUs. FY25 grew 32%. The 3\u20135 year management target exceeds 60% CAGR. Discount execution and competition, then fade.",
+      "sources": [
+        "K",
+        "D"
+      ]
+    },
+    "price_1": {
+      "value": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "note": "Revenue growth already incorporates product mix and pricing.",
+      "sources": [
+        "K",
+        "D"
+      ]
+    },
+    "volume_2": {
+      "value": [
+        0.1,
+        0.09,
+        0.08,
+        0.07,
+        0.06
+      ],
+      "note": "Model client processor units and ASP separately. The amended FY25 MD&A reports 15% unit growth and 31% ASP growth. Expect more normal mix and PC demand.",
+      "sources": [
+        "A"
+      ]
+    },
+    "price_2": {
+      "value": [
+        0.07,
+        0.05,
+        0.04,
+        0.03,
+        0.02
+      ],
+      "note": "Client ASP growth applies to stream 2. Other streams use the revenue growth proxy, so their separate price change is zero.",
+      "sources": [
+        "A"
+      ]
+    },
+    "volume_3": {
+      "value": [
+        0.08,
+        0.06,
+        0.04,
+        0.03,
+        0.02
+      ],
+      "note": "Gaming revenue growth proxy. The FY25 rebound followed a console-cycle trough. Fade to mature-cycle growth.",
+      "sources": [
+        "K"
+      ]
+    },
+    "price_3": {
+      "value": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "note": "Revenue growth already incorporates product mix and pricing.",
+      "sources": [
+        "K"
+      ]
+    },
+    "volume_4": {
+      "value": [
+        0.07,
+        0.09,
+        0.08,
+        0.07,
+        0.06
+      ],
+      "note": "Embedded revenue growth proxy. FY25 declined 3%. Model a gradual industrial inventory recovery.",
+      "sources": [
+        "K",
+        "D"
+      ]
+    },
+    "price_4": {
+      "value": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "note": "Revenue growth already incorporates product mix and pricing.",
+      "sources": [
+        "K",
+        "D"
+      ]
+    },
+    "gross_margin": {
+      "value": [
+        0.545,
+        0.56,
+        0.57,
+        0.58,
+        0.59
+      ],
+      "note": "FY25 before acquired COGS amortization was about 52.5%. Higher accelerator/CPU mix raises margin. Q1 guidance of 55% is non-GAAP and excludes additional expenses.",
+      "sources": [
+        "K",
+        "R"
+      ]
+    },
+    "rd_ratio": {
+      "value": [
+        0.225,
+        0.215,
+        0.205,
+        0.195,
+        0.19
+      ],
+      "note": "FY25 R&D was 23.4% of revenue. Absolute engineering spend grows as scale reduces its share of sales.",
+      "sources": [
+        "K"
+      ]
+    },
+    "sga_ratio": {
+      "value": [
+        0.115,
+        0.108,
+        0.1,
+        0.095,
+        0.09
+      ],
+      "note": "FY25 was 12.0% of sales. Revenue scales faster than distribution and administrative expenses.",
+      "sources": [
+        "K"
+      ]
+    },
+    "acq_amort": {
+      "value": [
+        2153,
+        2036,
+        1923,
+        1691,
+        1454
+      ],
+      "note": "Note 7 future amortization schedule. Forecast no further business combinations.",
+      "sources": [
+        "K"
+      ]
+    },
+    "receivable_days": {
+      "value": [
+        66,
+        64,
+        63,
+        62,
+        62
+      ],
+      "note": "FY25 ending receivables were approximately 66 days of sales. Assume modest collection improvement.",
+      "sources": [
+        "K"
+      ]
+    },
+    "inventory_days": {
+      "value": [
+        168,
+        163,
+        158,
+        153,
+        150
+      ],
+      "note": "FY25 inventory was 175 days of cost before acquired amortization. Gradual reductions allow for advanced-node lead times.",
+      "sources": [
+        "K"
+      ]
+    },
+    "payable_days": {
+      "value": [
+        65,
+        65,
+        65,
+        65,
+        65
+      ],
+      "note": "FY25 trade payables were about 65 days of product cost. Keep supplier terms stable.",
+      "sources": [
+        "K"
+      ]
+    },
+    "capex_rate": {
+      "value": [
+        0.032,
+        0.033,
+        0.033,
+        0.032,
+        0.03
+      ],
+      "note": "FY25 continuing capex was 2.8% of sales. Fabless production limits owned-fab investment, while labs and systems expand.",
+      "sources": [
+        "K"
+      ]
+    },
+    "dep_rate": {
+      "value": [
+        0.34,
+        0.34,
+        0.34,
+        0.34,
+        0.34
+      ],
+      "note": "FY25 non-acquisition D&A was $750M on $1,802M opening PP&E. Use a lower blended rate for newer assets and hold remaining other assets flat.",
+      "sources": [
+        "K"
+      ]
+    },
+    "repay": {
+      "value": [
+        875,
+        0,
+        625,
+        0,
+        750
+      ],
+      "note": "Note 9 contractual principal repayments. Unamortized issuance costs held steady.",
+      "sources": [
+        "K"
+      ]
+    },
+    "debt_raise": {
+      "value": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "note": "Cash funds maturities. No incremental borrowing assumed.",
+      "sources": [
+        "K"
+      ]
+    },
+    "payout": {
+      "value": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "note": "AMD did not pay dividends in the three historical years.",
+      "sources": [
+        "K"
+      ]
+    },
+    "buyback_rate": {
+      "value": [
+        0.04,
+        0.04,
+        0.04,
+        0.04,
+        0.04
+      ],
+      "note": "FY25 repurchases plus withholding were 5.6% of sales. Moderate the pace as the business scales.",
+      "sources": [
+        "K"
+      ]
+    },
+    "sbc_rate": {
+      "value": [
+        0.045,
+        0.043,
+        0.041,
+        0.04,
+        0.04
+      ],
+      "note": "FY25 SBC was 4.7% of sales. It remains an operating expense in EBIT and FCFF.",
+      "sources": [
+        "K"
+      ]
+    },
+    "tax_rate": {
+      "value": [
+        0.18,
+        0.18,
+        0.18,
+        0.18,
+        0.18
+      ],
+      "note": "FY25 recognized an $853M release of uncertain tax positions. Reversing it implies about 18% of pretax income.",
+      "sources": [
+        "K"
+      ]
+    },
+    "cash_yield": {
+      "value": [
+        0.035,
+        0.035,
+        0.035,
+        0.035,
+        0.035
+      ],
+      "note": "Assumed short-term yield below the 4.21% long-term Treasury rate.",
+      "sources": [
+        "K"
+      ]
+    },
+    "coupon": {
+      "value": [
+        0.04,
+        0.04,
+        0.04,
+        0.04,
+        0.04
+      ],
+      "note": "A 4% blended coupon approximates outstanding fixed-rate tranches, ranging from 2.375% to 4.393%.",
+      "sources": [
+        "K"
+      ]
+    },
+    "close": {
+      "value": 192.5,
+      "note": "5 Feb 2026 Nasdaq regular-session close. Look up the selected date on AMD IR.",
+      "sources": [
+        "I"
+      ]
+    },
+    "shares": {
+      "value": 1630.410843,
+      "note": "30 Jan 2026. 10-K cover. Used for market cap and spot dilution.",
+      "sources": [
+        "K"
+      ]
+    },
+    "incremental": {
+      "value": 12,
+      "note": "FY25 diluted average shares less basic (1,636 less 1,624). Proxy for ordinary equity awards.",
+      "sources": [
+        "K"
+      ]
+    },
+    "warrant_max": {
+      "value": 160,
+      "note": "Note 13 OpenAI warrant. Up to 160M shares at $0.01, subject to purchase and share-price milestones. None vested at FY25 close.",
+      "sources": [
+        "K"
+      ]
+    },
+    "warrant_probability": {
+      "value": 0.25,
+      "note": "Scenario estimate for future contingent dilution under the base growth forecast. Review zero/full vest bounds beside the DCF.",
+      "sources": [
+        "K"
+      ]
+    },
+    "warrant_strike": {
+      "value": 0.01,
+      "note": "Note 13 OpenAI exercise price. Expected proceeds added to equity bridge.",
+      "sources": [
+        "K"
+      ]
+    },
+    "rf": {
+      "value": 0.0421,
+      "note": "5 Feb 2026. Nominal US Treasury constant maturity for USD cash flows.",
+      "sources": [
+        "T"
+      ]
+    },
+    "erp": {
+      "value": 0.0425,
+      "note": "1 Feb 2026, Historical ERP, ERP (T12m), trailing 12-month cash flows.",
+      "sources": [
+        "E"
+      ]
+    },
+    "beta": {
+      "value": 1.5,
+      "note": "Jan 2026, US Semiconductor, 66 firms, cash-corrected unlevered beta.",
+      "sources": [
+        "B"
+      ]
+    },
+    "spread": {
+      "value": 0.004,
+      "note": "Jan 2026, large nonfinancial firms with EBIT/interest above 8.5x, synthetic AAA spread. Estimated marginal borrowing rate.",
+      "sources": [
+        "S"
+      ]
+    },
+    "debt_fv": {
+      "value": 3125,
+      "note": "Note 8, 27 Dec 2025. Current and long-term estimated fair values of $879M and $2,246M. Proxy at valuation date.",
+      "sources": [
+        "K"
+      ]
+    },
+    "cash_floor": {
+      "value": 0.025,
+      "note": "Analyst reserve of roughly nine days of revenue for a semiconductor supplier with long lead times. The increase enters operating NWC.",
+      "sources": [
+        "K"
+      ]
+    },
+    "nonop": {
+      "value": 1830,
+      "note": "Item 7A and Note 6. $198M marketable + ~$1.3bn nonmarketable holdings + $332M Sanmina earn-out. Carrying values proxy for realizable value.",
+      "sources": [
+        "K"
+      ]
+    },
+    "claims": {
+      "value": 0,
+      "note": "Consolidated balance sheet shows common equity only. Operating leases are expensed and excluded from debt.",
+      "sources": [
+        "K"
+      ]
+    },
+    "g": {
+      "value": 0.03,
+      "note": "Nominal mature growth below Treasury yield. Explicit high accelerator growth fades to this rate.",
+      "sources": [
+        "D",
+        "G"
+      ]
+    },
+    "roic": {
+      "value": 0.2,
+      "note": "Estimate reflects fabless economics, offset by high R&D and working capital needs. Terminal reinvestment equals growth divided by incremental ROIC.",
+      "sources": [
+        "K",
+        "G"
+      ]
+    },
+    "volume_shock": {
+      "value": -0.1,
+      "note": "Ten points slower annual Data Center growth tests delayed deployment and uptake against the >60% company target.",
+      "sources": [
+        "D"
+      ]
+    },
+    "margin_shock": {
+      "value": -0.02,
+      "note": "Two points of lower gross margin each year tests product mix, yields and export risk. FY25 net MI308 charges were $440M.",
+      "sources": [
+        "K",
+        "R"
+      ]
+    },
+    "price_shock": {
+      "value": -0.05,
+      "note": "Five points lower annual client ASP growth tests reversal of favorable FY25 mix.",
+      "sources": [
+        "A"
+      ]
+    },
+    "capex_shock": {
+      "value": 0.01,
+      "note": "One point higher annual capex/sales tests infrastructure requirements as AMD moves to rack-scale systems.",
+      "sources": [
+        "K"
+      ]
+    },
+    "wacc_step": {
+      "value": 0.005,
+      "note": "Two steps in either direction allow 1 point uncertainty in the peer beta and capital cost.",
+      "sources": [
+        "B"
+      ]
+    },
+    "growth_step": {
+      "value": 0.0025,
+      "note": "Two steps in either direction imply 2.5%\u20133.5% terminal growth.",
+      "sources": [
+        "G"
+      ]
+    },
+    "fcf_override": {
+      "value": 0,
+      "note": "Adjustment to straight-line estimate of remaining FCFF. No FY26 quarter had closed by 5 Feb. FY25 Q3 filing included in FY25 10-K.",
+      "sources": [
+        "K",
+        "Q"
+      ]
+    },
+    "netcash_adjust": {
+      "value": 0,
+      "note": "No later reported balance sheet. Estimate elapsed cash and debt changes using FY26 forecast and adjust for known discrete events if needed.",
+      "sources": [
+        "K"
+      ]
+    },
+    "q1_guidance": {
+      "value": 9800,
+      "note": "3 Feb 2026 guidance of $9.8bn \u00b1$300M. Compare with FY26 annual forecast. Q1 includes ~$100M MI308 China sales.",
+      "sources": [
+        "R"
+      ]
+    }
+  },
+  "sources": {
+    "K": {
+      "title": "FY25 Form 10-K",
+      "published": "2026-02-04",
+      "url": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000018/amd-20251227.htm"
+    },
+    "A": {
+      "title": "FY25 Form 10-K/A, corrected client drivers",
+      "published": "2026-02-04",
+      "url": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000021/amd-20251227.htm"
+    },
+    "P": {
+      "title": "FY24 Form 10-K",
+      "published": "2025-02-05",
+      "url": "https://www.sec.gov/Archives/edgar/data/2488/000000248825000012/amd-20241228.htm"
+    },
+    "Q": {
+      "title": "FY25 Q3 Form 10-Q",
+      "published": "2025-11-05",
+      "url": "https://www.sec.gov/Archives/edgar/data/2488/000000248825000166/amd-20250927.htm"
+    },
+    "R": {
+      "title": "Q4 earnings release and Q1 guidance",
+      "published": "2026-02-03",
+      "url": "https://ir.amd.com/financial-information/sec-filings/content/0000002488-26-000014/q42025991.htm"
+    },
+    "D": {
+      "title": "Financial Analyst Day outlook",
+      "published": "2025-11-11",
+      "url": "https://ir.amd.com/news-events/press-releases/detail/1266/amd-unveils-strategy-to-lead-the-1-trillion-compute-market-and-accelerate-next-phase-of-growth"
+    },
+    "I": {
+      "title": "AMD historical Nasdaq close",
+      "published": "2026-02-05",
+      "url": "https://ir.amd.com/stock-data/price-history"
+    },
+    "T": {
+      "title": "FRED DGS10, 10-year Treasury",
+      "published": "2026-02-05",
+      "url": "https://fred.stlouisfed.org/graph/?id=DGS10&cosd=2026-02-05&coed=2026-02-05"
+    },
+    "B": {
+      "title": "US industry betas, January 2026",
+      "published": "2026-01-05",
+      "url": "https://pages.stern.nyu.edu/~adamodar/New_Home_Page/datafile/Betas.html"
+    },
+    "E": {
+      "title": "US implied ERP, February observation",
+      "published": "2026-02-01",
+      "url": "https://pages.stern.nyu.edu/~adamodar/pc/implprem/ERPbymonth.xlsx"
+    },
+    "S": {
+      "title": "US synthetic rating spreads, January 2026",
+      "published": "2026-01-05",
+      "url": "https://pages.stern.nyu.edu/~adamodar/New_Home_Page/datafile/ratings.html"
+    },
+    "G": {
+      "title": "Stable growth reinvestment methodology",
+      "published": "2026-02-05",
+      "url": "https://pages.stern.nyu.edu/~adamodar/New_Home_Page/project/prques.htm"
+    }
+  },
+  "filing_detail": [
+    {
+      "line": "Net revenue",
+      "values": [
+        22680.0,
+        25785.0,
+        34639.0
+      ],
+      "section": "Income statement",
+      "source": "K"
+    },
+    {
+      "line": "Cost of sales",
+      "values": [
+        11278.0,
+        12114.0,
+        16456.0
+      ],
+      "section": "Income statement",
+      "source": "K"
+    },
+    {
+      "line": "Amortization of acquisition-related intangibles",
+      "values": [
+        942.0,
+        946.0,
+        1031.0
+      ],
+      "section": "Income statement",
+      "source": "K"
+    },
+    {
+      "line": "Total cost of sales",
+      "values": [
+        12220.0,
+        13060.0,
+        17487.0
+      ],
+      "section": "Income statement",
+      "source": "K"
+    },
+    {
+      "line": "Gross profit",
+      "values": [
+        10460.0,
+        12725.0,
+        17152.0
+      ],
+      "section": "Income statement",
+      "source": "K"
+    },
+    {
+      "line": "Research and development",
+      "values": [
+        5872.0,
+        6456.0,
+        8091.0
+      ],
+      "section": "Income statement",
+      "source": "K"
+    },
+    {
+      "line": "Marketing, general and administrative",
+      "values": [
+        2318.0,
+        2735.0,
+        4144.0
+      ],
+      "section": "Income statement",
+      "source": "K"
+    },
+    {
+      "line": "Amortization of acquisition-related intangibles",
+      "values": [
+        1869.0,
+        1448.0,
+        1223.0
+      ],
+      "section": "Income statement",
+      "source": "K"
+    },
+    {
+      "line": "Restructuring charges",
+      "values": [
+        0,
+        186.0,
+        0
+      ],
+      "section": "Income statement",
+      "source": "K"
+    },
+    {
+      "line": "Total operating expenses",
+      "values": [
+        10059.0,
+        10825.0,
+        13458.0
+      ],
+      "section": "Income statement",
+      "source": "K"
+    },
+    {
+      "line": "Operating income",
+      "values": [
+        401.0,
+        1900.0,
+        3694.0
+      ],
+      "section": "Income statement",
+      "source": "K"
+    },
+    {
+      "line": "Interest expense",
+      "values": [
+        -106.0,
+        -92.0,
+        -131.0
+      ],
+      "section": "Income statement",
+      "source": "K"
+    },
+    {
+      "line": "Other income (expense), net",
+      "values": [
+        197.0,
+        181.0,
+        577.0
+      ],
+      "section": "Income statement",
+      "source": "K"
+    },
+    {
+      "line": "Income from continuing operations before income taxes and equity income",
+      "values": [
+        492.0,
+        1989.0,
+        4140.0
+      ],
+      "section": "Income statement",
+      "source": "K"
+    },
+    {
+      "line": "Income tax provision (benefit)",
+      "values": [
+        -346.0,
+        381.0,
+        -103.0
+      ],
+      "section": "Income statement",
+      "source": "K"
+    },
+    {
+      "line": "Equity income in investee",
+      "values": [
+        16.0,
+        33.0,
+        26.0
+      ],
+      "section": "Income statement",
+      "source": "K"
+    },
+    {
+      "line": "Income from continuing operations, net of tax",
+      "values": [
+        854.0,
+        1641.0,
+        4269.0
+      ],
+      "section": "Income statement",
+      "source": "K"
+    },
+    {
+      "line": "Income from discontinued operations, net of tax",
+      "values": [
+        0,
+        0,
+        66.0
+      ],
+      "section": "Income statement",
+      "source": "K"
+    },
+    {
+      "line": "Net income",
+      "values": [
+        854.0,
+        1641.0,
+        4335.0
+      ],
+      "section": "Income statement",
+      "source": "K"
+    },
+    {
+      "line": "Earnings from continuing operations - basic",
+      "values": [
+        0.53,
+        1.01,
+        2.63
+      ],
+      "section": "Income statement",
+      "source": "K"
+    },
+    {
+      "line": "Earnings from discontinued operations - basic",
+      "values": [
+        0,
+        0,
+        0.04
+      ],
+      "section": "Income statement",
+      "source": "K"
+    },
+    {
+      "line": "Basic earnings per share",
+      "values": [
+        0.53,
+        1.01,
+        2.67
+      ],
+      "section": "Income statement",
+      "source": "K"
+    },
+    {
+      "line": "Earnings from continuing operations - diluted",
+      "values": [
+        0.53,
+        1.0,
+        2.61
+      ],
+      "section": "Income statement",
+      "source": "K"
+    },
+    {
+      "line": "Earnings from discontinued operations - diluted",
+      "values": [
+        0,
+        0,
+        0.04
+      ],
+      "section": "Income statement",
+      "source": "K"
+    },
+    {
+      "line": "Diluted earnings per share",
+      "values": [
+        0.53,
+        1.0,
+        2.65
+      ],
+      "section": "Income statement",
+      "source": "K"
+    },
+    {
+      "line": "Basic",
+      "values": [
+        1614.0,
+        1620.0,
+        1624.0
+      ],
+      "section": "Income statement",
+      "source": "K"
+    },
+    {
+      "line": "Diluted",
+      "values": [
+        1625.0,
+        1637.0,
+        1636.0
+      ],
+      "section": "Income statement",
+      "source": "K"
+    },
+    {
+      "line": "Net income",
+      "values": [
+        854.0,
+        1641.0,
+        4335.0
+      ],
+      "section": "Cash flow statement",
+      "source": "K"
+    },
+    {
+      "line": "Income from discontinued operations, net of tax",
+      "values": [
+        0,
+        0,
+        -66.0
+      ],
+      "section": "Cash flow statement",
+      "source": "K"
+    },
+    {
+      "line": "Depreciation and amortization",
+      "values": [
+        642.0,
+        671.0,
+        750.0
+      ],
+      "section": "Cash flow statement",
+      "source": "K"
+    },
+    {
+      "line": "Amortization of acquisition-related intangibles",
+      "values": [
+        2811.0,
+        2393.0,
+        2254.0
+      ],
+      "section": "Cash flow statement",
+      "source": "K"
+    },
+    {
+      "line": "Stock-based compensation",
+      "values": [
+        1384.0,
+        1407.0,
+        1638.0
+      ],
+      "section": "Cash flow statement",
+      "source": "K"
+    },
+    {
+      "line": "(Gains) losses on long-term investments, net",
+      "values": [
+        -1.0,
+        0,
+        -341.0
+      ],
+      "section": "Cash flow statement",
+      "source": "K"
+    },
+    {
+      "line": "Deferred income taxes",
+      "values": [
+        -1019.0,
+        -1163.0,
+        248.0
+      ],
+      "section": "Cash flow statement",
+      "source": "K"
+    },
+    {
+      "line": "Inventory loss at (recovery from) contract manufacturer",
+      "values": [
+        0,
+        65.0,
+        -67.0
+      ],
+      "section": "Cash flow statement",
+      "source": "K"
+    },
+    {
+      "line": "Other",
+      "values": [
+        45.0,
+        125.0,
+        120.0
+      ],
+      "section": "Cash flow statement",
+      "source": "K"
+    },
+    {
+      "line": "Accounts receivable, net",
+      "values": [
+        -1339.0,
+        -1865.0,
+        -121.0
+      ],
+      "section": "Cash flow statement",
+      "source": "K"
+    },
+    {
+      "line": "Inventories",
+      "values": [
+        -580.0,
+        -1458.0,
+        -2189.0
+      ],
+      "section": "Cash flow statement",
+      "source": "K"
+    },
+    {
+      "line": "Prepaid expenses and other assets",
+      "values": [
+        -390.0,
+        339.0,
+        -11.0
+      ],
+      "section": "Cash flow statement",
+      "source": "K"
+    },
+    {
+      "line": "Accounts payable",
+      "values": [
+        -519.0,
+        3.0,
+        410.0
+      ],
+      "section": "Cash flow statement",
+      "source": "K"
+    },
+    {
+      "line": "Accrued and other liabilities",
+      "values": [
+        -221.0,
+        883.0,
+        -467.0
+      ],
+      "section": "Cash flow statement",
+      "source": "K"
+    },
+    {
+      "line": "Net cash provided by operating activities of continuing operations",
+      "values": [
+        1667.0,
+        3041.0,
+        6493.0
+      ],
+      "section": "Cash flow statement",
+      "source": "K"
+    },
+    {
+      "line": "Net cash provided by operating activities of discontinued operations",
+      "values": [
+        0,
+        0,
+        1216.0
+      ],
+      "section": "Cash flow statement",
+      "source": "K"
+    },
+    {
+      "line": "Net cash provided by operating activities",
+      "values": [
+        1667.0,
+        3041.0,
+        7709.0
+      ],
+      "section": "Cash flow statement",
+      "source": "K"
+    },
+    {
+      "line": "Purchases of property and equipment",
+      "values": [
+        -546.0,
+        -636.0,
+        -974.0
+      ],
+      "section": "Cash flow statement",
+      "source": "K"
+    },
+    {
+      "line": "Purchases of short-term investments",
+      "values": [
+        -3722.0,
+        -1493.0,
+        -5470.0
+      ],
+      "section": "Cash flow statement",
+      "source": "K"
+    },
+    {
+      "line": "Proceeds from maturity of short-term investments",
+      "values": [
+        2687.0,
+        1416.0,
+        1765.0
+      ],
+      "section": "Cash flow statement",
+      "source": "K"
+    },
+    {
+      "line": "Proceeds from sale of short-term investments",
+      "values": [
+        300.0,
+        616.0,
+        80.0
+      ],
+      "section": "Cash flow statement",
+      "source": "K"
+    },
+    {
+      "line": "Acquisitions, net of cash acquired",
+      "values": [
+        -131.0,
+        -548.0,
+        -1760.0
+      ],
+      "section": "Cash flow statement",
+      "source": "K"
+    },
+    {
+      "line": "Related party loan and equity method investment",
+      "values": [
+        0,
+        -117.0,
+        0
+      ],
+      "section": "Cash flow statement",
+      "source": "K"
+    },
+    {
+      "line": "Purchases of long-term investments",
+      "values": [
+        -11.0,
+        -341.0,
+        -502.0
+      ],
+      "section": "Cash flow statement",
+      "source": "K"
+    },
+    {
+      "line": "Other",
+      "values": [
+        0,
+        2.0,
+        10.0
+      ],
+      "section": "Cash flow statement",
+      "source": "K"
+    },
+    {
+      "line": "Net cash used in investing activities of continuing operations",
+      "values": [
+        -1423.0,
+        -1101.0,
+        -6851.0
+      ],
+      "section": "Cash flow statement",
+      "source": "K"
+    },
+    {
+      "line": "Proceeds from divestiture, net of cash divested",
+      "values": [
+        0,
+        0,
+        1356.0
+      ],
+      "section": "Cash flow statement",
+      "source": "K"
+    },
+    {
+      "line": "Purchases of property and equipment",
+      "values": [
+        0,
+        0,
+        -38.0
+      ],
+      "section": "Cash flow statement",
+      "source": "K"
+    },
+    {
+      "line": "Net cash provided by investing activities of discontinued operations",
+      "values": [
+        0,
+        0,
+        1318.0
+      ],
+      "section": "Cash flow statement",
+      "source": "K"
+    },
+    {
+      "line": "Net cash used in investing activities",
+      "values": [
+        -1423.0,
+        -1101.0,
+        -5533.0
+      ],
+      "section": "Cash flow statement",
+      "source": "K"
+    },
+    {
+      "line": "Proceeds from debt and commercial paper issuance, net of issuance costs",
+      "values": [
+        0,
+        0,
+        2441.0
+      ],
+      "section": "Cash flow statement",
+      "source": "K"
+    },
+    {
+      "line": "Repayment of debt and commercial paper",
+      "values": [
+        0,
+        -750.0,
+        -950.0
+      ],
+      "section": "Cash flow statement",
+      "source": "K"
+    },
+    {
+      "line": "Proceeds from sales of common stock through employee equity plans",
+      "values": [
+        268.0,
+        279.0,
+        285.0
+      ],
+      "section": "Cash flow statement",
+      "source": "K"
+    },
+    {
+      "line": "Repurchases of common stock",
+      "values": [
+        -985.0,
+        -862.0,
+        -1316.0
+      ],
+      "section": "Cash flow statement",
+      "source": "K"
+    },
+    {
+      "line": "Stock repurchases for tax withholding on employee equity plans",
+      "values": [
+        -427.0,
+        -728.0,
+        -607.0
+      ],
+      "section": "Cash flow statement",
+      "source": "K"
+    },
+    {
+      "line": "Settlement of contingent consideration liability",
+      "values": [
+        0,
+        0,
+        -284.0
+      ],
+      "section": "Cash flow statement",
+      "source": "K"
+    },
+    {
+      "line": "Other",
+      "values": [
+        -2.0,
+        -1.0,
+        0
+      ],
+      "section": "Cash flow statement",
+      "source": "K"
+    },
+    {
+      "line": "Net cash used in financing activities",
+      "values": [
+        -1146.0,
+        -2062.0,
+        -431.0
+      ],
+      "section": "Cash flow statement",
+      "source": "K"
+    },
+    {
+      "line": "Net increase (decrease) in cash, cash equivalents and restricted cash",
+      "values": [
+        -902.0,
+        -122.0,
+        1745.0
+      ],
+      "section": "Cash flow statement",
+      "source": "K"
+    },
+    {
+      "line": "Cash, cash equivalents and restricted cash at beginning of year",
+      "values": [
+        4835.0,
+        3933.0,
+        3811.0
+      ],
+      "section": "Cash flow statement",
+      "source": "K"
+    },
+    {
+      "line": "Cash, cash equivalents and restricted cash at end of year",
+      "values": [
+        3933.0,
+        3811.0,
+        5556.0
+      ],
+      "section": "Cash flow statement",
+      "source": "K"
+    },
+    {
+      "line": "Cash and cash equivalents",
+      "values": [
+        null,
+        3787.0,
+        5539.0
+      ],
+      "section": "Balance sheet",
+      "source": "K"
+    },
+    {
+      "line": "Short-term investments",
+      "values": [
+        null,
+        1345.0,
+        5013.0
+      ],
+      "section": "Balance sheet",
+      "source": "K"
+    },
+    {
+      "line": "Accounts receivable, net",
+      "values": [
+        null,
+        6192.0,
+        6315.0
+      ],
+      "section": "Balance sheet",
+      "source": "K"
+    },
+    {
+      "line": "Inventories",
+      "values": [
+        null,
+        5734.0,
+        7920.0
+      ],
+      "section": "Balance sheet",
+      "source": "K"
+    },
+    {
+      "line": "Prepaid expenses and other current assets",
+      "values": [
+        null,
+        1991.0,
+        2160.0
+      ],
+      "section": "Balance sheet",
+      "source": "K"
+    },
+    {
+      "line": "Total current assets",
+      "values": [
+        null,
+        19049.0,
+        26947.0
+      ],
+      "section": "Balance sheet",
+      "source": "K"
+    },
+    {
+      "line": "Property and equipment, net",
+      "values": [
+        null,
+        1802.0,
+        2312.0
+      ],
+      "section": "Balance sheet",
+      "source": "K"
+    },
+    {
+      "line": "Goodwill",
+      "values": [
+        null,
+        24839.0,
+        25126.0
+      ],
+      "section": "Balance sheet",
+      "source": "K"
+    },
+    {
+      "line": "Acquisition-related intangibles, net",
+      "values": [
+        null,
+        18930.0,
+        16705.0
+      ],
+      "section": "Balance sheet",
+      "source": "K"
+    },
+    {
+      "line": "Deferred tax assets, net",
+      "values": [
+        null,
+        688.0,
+        384.0
+      ],
+      "section": "Balance sheet",
+      "source": "K"
+    },
+    {
+      "line": "Other non-current assets",
+      "values": [
+        null,
+        3918.0,
+        5452.0
+      ],
+      "section": "Balance sheet",
+      "source": "K"
+    },
+    {
+      "line": "Total assets",
+      "values": [
+        null,
+        69226.0,
+        76926.0
+      ],
+      "section": "Balance sheet",
+      "source": "K"
+    },
+    {
+      "line": "Accounts payable",
+      "values": [
+        null,
+        2466.0,
+        2929.0
+      ],
+      "section": "Balance sheet",
+      "source": "K"
+    },
+    {
+      "line": "Accrued liabilities",
+      "values": [
+        null,
+        4260.0,
+        5250.0
+      ],
+      "section": "Balance sheet",
+      "source": "K"
+    },
+    {
+      "line": "Current portion of long-term debt, net",
+      "values": [
+        null,
+        0,
+        874.0
+      ],
+      "section": "Balance sheet",
+      "source": "K"
+    },
+    {
+      "line": "Other current liabilities",
+      "values": [
+        null,
+        555.0,
+        402.0
+      ],
+      "section": "Balance sheet",
+      "source": "K"
+    },
+    {
+      "line": "Total current liabilities",
+      "values": [
+        null,
+        7281.0,
+        9455.0
+      ],
+      "section": "Balance sheet",
+      "source": "K"
+    },
+    {
+      "line": "Long-term debt, net of current portion",
+      "values": [
+        null,
+        1721.0,
+        2348.0
+      ],
+      "section": "Balance sheet",
+      "source": "K"
+    },
+    {
+      "line": "Long-term operating lease liabilities",
+      "values": [
+        null,
+        491.0,
+        625.0
+      ],
+      "section": "Balance sheet",
+      "source": "K"
+    },
+    {
+      "line": "Deferred tax liabilities",
+      "values": [
+        null,
+        349.0,
+        313.0
+      ],
+      "section": "Balance sheet",
+      "source": "K"
+    },
+    {
+      "line": "Other long-term liabilities",
+      "values": [
+        null,
+        1816.0,
+        1186.0
+      ],
+      "section": "Balance sheet",
+      "source": "K"
+    },
+    {
+      "line": "Common stock, par value $ 0.01 ; shares authorized: 4,000 ; shares issued: 1,695 and 1,680 ; shares outstanding: 1,630 and 1,622",
+      "values": [
+        null,
+        17.0,
+        17.0
+      ],
+      "section": "Balance sheet",
+      "source": "K"
+    },
+    {
+      "line": "Additional paid-in capital",
+      "values": [
+        null,
+        61362.0,
+        63365.0
+      ],
+      "section": "Balance sheet",
+      "source": "K"
+    },
+    {
+      "line": "Treasury stock, at cost (shares held: 65 and 58 )",
+      "values": [
+        null,
+        -6106.0,
+        -7079.0
+      ],
+      "section": "Balance sheet",
+      "source": "K"
+    },
+    {
+      "line": "Retained earnings",
+      "values": [
+        null,
+        2364.0,
+        6699.0
+      ],
+      "section": "Balance sheet",
+      "source": "K"
+    },
+    {
+      "line": "Accumulated other comprehensive loss",
+      "values": [
+        null,
+        -69.0,
+        -3.0
+      ],
+      "section": "Balance sheet",
+      "source": "K"
+    },
+    {
+      "line": "Total stockholders\u2019 equity",
+      "values": [
+        null,
+        57568.0,
+        62999.0
+      ],
+      "section": "Balance sheet",
+      "source": "K"
+    },
+    {
+      "line": "Total liabilities and stockholders\u2019 equity",
+      "values": [
+        null,
+        69226.0,
+        76926.0
+      ],
+      "section": "Balance sheet",
+      "source": "K"
+    },
+    {
+      "line": "Cash and cash equivalents",
+      "values": [
+        3933.0,
+        null,
+        null
+      ],
+      "section": "Balance sheet",
+      "source": "P"
+    },
+    {
+      "line": "Short-term investments",
+      "values": [
+        1840.0,
+        null,
+        null
+      ],
+      "section": "Balance sheet",
+      "source": "P"
+    },
+    {
+      "line": "Accounts receivable, net",
+      "values": [
+        4323.0,
+        null,
+        null
+      ],
+      "section": "Balance sheet",
+      "source": "P"
+    },
+    {
+      "line": "Inventories",
+      "values": [
+        4351.0,
+        null,
+        null
+      ],
+      "section": "Balance sheet",
+      "source": "P"
+    },
+    {
+      "line": "Receivables from related parties",
+      "values": [
+        9.0,
+        null,
+        null
+      ],
+      "section": "Balance sheet",
+      "source": "P"
+    },
+    {
+      "line": "Prepaid expenses and other current assets",
+      "values": [
+        2312.0,
+        null,
+        null
+      ],
+      "section": "Balance sheet",
+      "source": "P"
+    },
+    {
+      "line": "Total current assets",
+      "values": [
+        16768.0,
+        null,
+        null
+      ],
+      "section": "Balance sheet",
+      "source": "P"
+    },
+    {
+      "line": "Property and equipment, net",
+      "values": [
+        1589.0,
+        null,
+        null
+      ],
+      "section": "Balance sheet",
+      "source": "P"
+    },
+    {
+      "line": "Operating lease right-of-use assets",
+      "values": [
+        633.0,
+        null,
+        null
+      ],
+      "section": "Balance sheet",
+      "source": "P"
+    },
+    {
+      "line": "Goodwill",
+      "values": [
+        24262.0,
+        null,
+        null
+      ],
+      "section": "Balance sheet",
+      "source": "P"
+    },
+    {
+      "line": "Acquisition-related intangibles",
+      "values": [
+        21363.0,
+        null,
+        null
+      ],
+      "section": "Balance sheet",
+      "source": "P"
+    },
+    {
+      "line": "Investment: equity method",
+      "values": [
+        99.0,
+        null,
+        null
+      ],
+      "section": "Balance sheet",
+      "source": "P"
+    },
+    {
+      "line": "Deferred tax assets, net",
+      "values": [
+        366.0,
+        null,
+        null
+      ],
+      "section": "Balance sheet",
+      "source": "P"
+    },
+    {
+      "line": "Other non-current assets",
+      "values": [
+        2805.0,
+        null,
+        null
+      ],
+      "section": "Balance sheet",
+      "source": "P"
+    },
+    {
+      "line": "Total assets",
+      "values": [
+        67885.0,
+        null,
+        null
+      ],
+      "section": "Balance sheet",
+      "source": "P"
+    },
+    {
+      "line": "Accounts payable",
+      "values": [
+        2055.0,
+        null,
+        null
+      ],
+      "section": "Balance sheet",
+      "source": "P"
+    },
+    {
+      "line": "Payables to related parties",
+      "values": [
+        363.0,
+        null,
+        null
+      ],
+      "section": "Balance sheet",
+      "source": "P"
+    },
+    {
+      "line": "Accrued liabilities",
+      "values": [
+        3082.0,
+        null,
+        null
+      ],
+      "section": "Balance sheet",
+      "source": "P"
+    },
+    {
+      "line": "Current portion of long-term debt, net",
+      "values": [
+        751.0,
+        null,
+        null
+      ],
+      "section": "Balance sheet",
+      "source": "P"
+    },
+    {
+      "line": "Other current liabilities",
+      "values": [
+        438.0,
+        null,
+        null
+      ],
+      "section": "Balance sheet",
+      "source": "P"
+    },
+    {
+      "line": "Total current liabilities",
+      "values": [
+        6689.0,
+        null,
+        null
+      ],
+      "section": "Balance sheet",
+      "source": "P"
+    },
+    {
+      "line": "Long-term debt, net of current portion",
+      "values": [
+        1717.0,
+        null,
+        null
+      ],
+      "section": "Balance sheet",
+      "source": "P"
+    },
+    {
+      "line": "Long-term operating lease liabilities",
+      "values": [
+        535.0,
+        null,
+        null
+      ],
+      "section": "Balance sheet",
+      "source": "P"
+    },
+    {
+      "line": "Deferred tax liabilities",
+      "values": [
+        1202.0,
+        null,
+        null
+      ],
+      "section": "Balance sheet",
+      "source": "P"
+    },
+    {
+      "line": "Other long-term liabilities",
+      "values": [
+        1850.0,
+        null,
+        null
+      ],
+      "section": "Balance sheet",
+      "source": "P"
+    },
+    {
+      "line": "Common stock, par value $ 0.01 ; shares authorized: 2,250 ; shares issued: 1,680 and 1,663 ; shares outstanding: 1,622 and 1,616",
+      "values": [
+        17.0,
+        null,
+        null
+      ],
+      "section": "Balance sheet",
+      "source": "P"
+    },
+    {
+      "line": "Additional paid-in capital",
+      "values": [
+        59676.0,
+        null,
+        null
+      ],
+      "section": "Balance sheet",
+      "source": "P"
+    },
+    {
+      "line": "Treasury stock, at cost (shares held: 58 and 47 )",
+      "values": [
+        -4514.0,
+        null,
+        null
+      ],
+      "section": "Balance sheet",
+      "source": "P"
+    },
+    {
+      "line": "Retained earnings",
+      "values": [
+        723.0,
+        null,
+        null
+      ],
+      "section": "Balance sheet",
+      "source": "P"
+    },
+    {
+      "line": "Accumulated other comprehensive loss",
+      "values": [
+        -10.0,
+        null,
+        null
+      ],
+      "section": "Balance sheet",
+      "source": "P"
+    },
+    {
+      "line": "Total stockholders\u2019 equity",
+      "values": [
+        55892.0,
+        null,
+        null
+      ],
+      "section": "Balance sheet",
+      "source": "P"
+    },
+    {
+      "line": "Total liabilities and stockholders\u2019 equity",
+      "values": [
+        67885.0,
+        null,
+        null
+      ],
+      "section": "Balance sheet",
+      "source": "P"
+    },
+    {
+      "line": "FY25 processor shipment growth",
+      "section": "FY25 corrected MD&A",
+      "values": [
+        null,
+        null,
+        0.15
+      ],
+      "source": "A"
+    },
+    {
+      "line": "FY25 processor ASP growth",
+      "section": "FY25 corrected MD&A",
+      "values": [
+        null,
+        null,
+        0.31
+      ],
+      "source": "A"
+    },
+    {
+      "line": "MI308 export-control net charge ($M)",
+      "section": "FY25 operating costs",
+      "values": [
+        null,
+        null,
+        440
+      ],
+      "source": "R"
+    },
+    {
+      "line": "Release of uncertain tax positions ($M)",
+      "section": "FY25 tax benefit",
+      "values": [
+        null,
+        null,
+        853
+      ],
+      "source": "K"
+    },
+    {
+      "line": "Net revenue, nine months to 27 Sep 2025",
+      "values": [
+        null,
+        18127,
+        24369
+      ],
+      "section": "Q3 10-Q, nine months and prior comparable",
+      "source": "Q"
+    },
+    {
+      "line": "Net income, nine months to 27 Sep 2025",
+      "values": [
+        null,
+        1159,
+        2824
+      ],
+      "section": "Q3 10-Q, nine months and prior comparable",
+      "source": "Q"
+    }
+  ],
+  "history_start": "2023-01-01"
+}
